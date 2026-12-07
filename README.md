@@ -2,6 +2,9 @@
 
 I'm a data analyst in training, learning data analytics with TS Academy.
 
+## Portfolio
+See my work: [My Portfolio](https://github.com/Eloghosa01/portfolio)
+
 ## What I'm learning
 Excel, SQL and Power BI, then Python and Dune for on-chain analytics.
 
